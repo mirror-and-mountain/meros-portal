@@ -1,6 +1,7 @@
 <div class="p-5">
     {!! $formHtml !!}
 </div>
+@include('meros::forms.livewire-repeater-loader')
 @script
     <script>
         (() => {

@@ -2,7 +2,6 @@
 
 namespace MM\Meros\Portal\App\Middleware;
 
-use Closure;
 use Illuminate\Auth\Middleware\Authenticate as Base;
 use Illuminate\Http\Request;
 
