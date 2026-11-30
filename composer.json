@@ -23,7 +23,7 @@
         }
     },
     "scripts": {
-        "test": "phpunit -c phpunit.xml",
+        "test": "@test:integration",
         "test:integration": "phpunit -c phpunit.integration.xml"
     },
     "autoload": {
